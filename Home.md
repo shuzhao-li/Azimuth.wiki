@@ -2,11 +2,17 @@
 
 This is the experimental noSQL database to store both experimental mass spec data (metabolites and other chemicals) and metabolic models, thus key infrastructure to enable continuous upgrade of metabolic knowledge.
 
+This will be GCP based. We will experiment the design using various kinds and data models.
+
 Starting points of experimental database v1 (Azimuth-proto-v1, 2019/06; Project Leads - Steve Pittard, Shuzhao Li):
 
-* Import existing metabolic models into Azimuth-proto-v1 (**Zhenghao Chu, Amnah Siddiqa**).
+* Import existing metabolic models into Azimuth-proto-v1 (**Shaojun Yu, Amnah Siddiqa**).
 
-  This includes HMDB, RECON3D.
+  Start with RECON3D.
+
+* Import existing metabolite databases into Azimuth-proto-v1 (**Zhenghao Chu**).
+
+  Start with HMDB.
 
 * Upload experimental data from U2C to Azimuth-proto-v1 (**Zhenghao Chu, Yating Wang**).
 
