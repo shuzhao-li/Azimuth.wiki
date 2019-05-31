@@ -1,11 +1,23 @@
-# Azimuth
-Both for metabolic models and metabolites.
+# Azimuth - internal development
 
-Metablolic models consist of reactions and pathways.
-* from existing databases if license compatible
-* new curation, also open to public submission.
-* computational inference (including from network reconstruction)
+This is the experimental noSQL database to store both experimental mass spec data (metabolites and other chemicals) and metabolic models, thus key infrastructure to enable continuous upgrade of metabolic knowledge.
 
-Metabolites include known and unknown.
-also open to public submission.
-An empirical compound can carry probabilistic annotations. Driven by experimental data.
+Starting points of experimental database v1 (Azimuth-proto-v1, 2019/06; Project Leads - Steve Pittard, Shuzhao Li):
+
+* Import existing metabolic models into Azimuth-proto-v1 (**Zhenghao Chu, Amnah Siddiqa**).
+
+  This includes HMDB, RECON3D.
+
+* Upload experimental data from U2C to Azimuth-proto-v1 (**Zhenghao Chu, Yating Wang**).
+
+  Start with two experiments, including MS1 and MS^n.
+
+  We'll try out models for a chemical feature. 
+
+  Each feature can be defined by m/z, retention time, mas intensity, total ion count, FWHM and peak shape, and meta information from the experiment (instrument, experiment ID, etc).
+
+* Experimenting UI for data presentation and visualization (**Shaojun Yu, Zhenghao Chu**).
+
+  This will be javasript based.
+
+  Use http://adap.cloud/ and HMDB as starting examples.
