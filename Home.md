@@ -4,7 +4,20 @@ This is the experimental noSQL database to store both experimental mass spec dat
 
 This will be GCP based. We will experiment the design using various kinds and data models.
 
-Starting points of experimental database v1 (Azimuth-proto-v1, 2019/06; Project Leads - Steve Pittard, Shuzhao Li):
+## Three sub-Databases, with associated applications
+
+* serve released metabolic models (app: azimuth-serve)
+
+  The operational model is similar to MiSigDB, which serves GSEA and community. 
+
+* store information towards curating new reactions and pathways (app: azimuth-curate)
+
+  An upgrade path of metabolic models.
+
+* store processed, structured mass spectrometry data (app: azimuth-extract)
+
+  Culminating computable data, enabling new scientific discoveries.
+
 
 ***
 **To import mummichog models**
@@ -54,15 +67,15 @@ We should have these 773 models (ignore EBI models for now) accessible from Azim
 ***
 **Planning**
 
-* Import existing metabolic models into Azimuth-proto-v1 (**Shaojun Yu, Amnah Siddiqa**).
+* Import existing metabolic models into Azimuth-proto-v1 
 
-  Start with RECON3D.
+  Start with MFN in mummichog, then RECON3D.
 
-* Import existing metabolite databases into Azimuth-proto-v1 (**Zhenghao Chu**).
+* Import existing metabolite databases into Azimuth-proto-v1 
 
   Start with HMDB.
 
-* Upload experimental data from U2C to Azimuth-proto-v1 (**Zhenghao Chu, Yating Wang**).
+* Upload experimental data from U2C to Azimuth-proto-v1 
 
   Start with two experiments, including MS1 and MS^n.
 
@@ -70,8 +83,8 @@ We should have these 773 models (ignore EBI models for now) accessible from Azim
 
   Each feature can be defined by m/z, retention time, mas intensity, total ion count, FWHM and peak shape, and meta information from the experiment (instrument, experiment ID, etc).
 
-* Experimenting UI for data presentation and visualization (**Shaojun Yu, Zhenghao Chu**).
+* Experimenting UI for data presentation and visualization 
 
   This will be javasript based.
 
-  Use http://adap.cloud/ and HMDB as starting examples.
+  Use Massbank of North America, http://adap.cloud/ and HMDB as starting examples.
