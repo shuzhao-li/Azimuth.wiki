@@ -58,9 +58,9 @@ https://pypi.org/project/mummichog1/#files
 Download SQLite format:
 https://www.metaboanalyst.ca/faces/docs/Models.xhtml
 
-We should have these 773 models (ignore EBI models for now) accessible from Azimuth.
+We should have these models accessible from Azimuth.
 
-[Shuzhao 2019-09-03]
+[Shuzhao 2019-09-03, updated 2020/2]
 
 
 
@@ -88,3 +88,11 @@ We should have these 773 models (ignore EBI models for now) accessible from Azim
   This will be javasript based.
 
   Use Massbank of North America, http://adap.cloud/ and HMDB as starting examples.
+
+## Future modeling
+
+The metabolic models can become more elaborate. The COBRA project has a set of model definitions, which can be considered at next stage:
+
+https://github.com/opencobra/cobrapy/tree/devel/cobra
+
+
