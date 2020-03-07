@@ -18,6 +18,8 @@ This will be GCP based. We will experiment the design using various kinds and da
 
   Culminating computable data, enabling new scientific discoveries.
 
+  **Also keeping a copy of common mass differences, including isotope/adducts
+
 
 ***
 **To import mummichog models**
