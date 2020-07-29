@@ -15,3 +15,31 @@ An empirical compound can carry probabilistic annotations. Driven by experimenta
 
 The database will be open to public submission in the future.
 
+
+## Using Google Firestore client to access Azimuth
+
+Doc on Google Firestore client:
+https://cloud.google.com/firestore/docs/quickstart-servers
+
+
+Used for Azimuth:
+# set credentials
+$ export GOOGLE_APPLICATION_CREDENTIALS="/***/***.json"
+
+# Need install google.cloud and likely more clients
+
+`>>> from google.cloud import firestore`
+`>>> db = firestore.Client()`
+`>>> for R in metabolic_rxns:`
+`>>>   dref = db.collection(u'reactions').document( R['id'] )`
+`>>>   R['species'] = 'hsa'`
+`>>>   dref.set(R)`
+
+
+
+
+
+
+
+
+
