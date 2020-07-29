@@ -23,16 +23,21 @@ https://cloud.google.com/firestore/docs/quickstart-servers
 
 
 Used for Azimuth:
-# set credentials
-$ export GOOGLE_APPLICATION_CREDENTIALS="/***/***.json"
+**set credentials**
+`$ export GOOGLE_APPLICATION_CREDENTIALS="/***/***.json"`
 
 # Need install google.cloud and likely more clients
 
 `>>> from google.cloud import firestore`
+
 `>>> db = firestore.Client()`
+
 `>>> for R in metabolic_rxns:`
+
 `>>>   dref = db.collection(u'reactions').document( R['id'] )`
+
 `>>>   R['species'] = 'hsa'`
+
 `>>>   dref.set(R)`
 
 
