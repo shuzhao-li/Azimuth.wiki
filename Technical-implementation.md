@@ -26,7 +26,7 @@ Used for Azimuth:
 **set credentials**
 `$ export GOOGLE_APPLICATION_CREDENTIALS="/***/***.json"`
 
-# Need install google.cloud and likely more clients
+**Need install google.cloud and likely more clients**
 
 `>>> from google.cloud import firestore`
 
