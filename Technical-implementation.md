@@ -41,6 +41,95 @@ Used for Azimuth:
 `>>>   dref.set(R)`
 
 
+## Change to hierarchical DB structure using Subcollections
+
+https://firebase.google.com/docs/firestore/data-model#subcollections
+
+
+    ├── Production
+    │   ├── Mummichog
+    │   │   ├── model1
+    │   │   ├── model2
+    │   │   ├── model3
+    │   │   └── modelx
+    │   ├── GEMS
+    │   │   ├── model1
+    │   │   ├── model2
+    │   │   ├── model3
+    │   │   └── modelx
+    │   ├── Annotation
+    │   │   ├── contaminants
+    │   │   ├── commonMass
+    │   │   ├── library1
+    │   │   └── library2
+    │   ├── Ontology
+    │   │   ├── pathways
+    │   │   ├── metaboliteSets
+    │   │   ├── similarityGroups
+    │   │   └── ontologyTrees
+    │   ├── Compounds
+    │   ├── Reactions
+    │   └── EmpiricalCompounds
+    │
+    ├── Staging
+    │   ├── Mummichog
+    │   │   ├── model1
+    │   │   ├── model2
+    │   │   ├── model3
+    │   │   └── modelx
+    │   ├── GEMS
+    │   │   ├── model1
+    │   │   ├── model2
+    │   │   ├── model3
+    │   │   └── modelx
+    │   ├── Annotation
+    │   │   ├── contaminants
+    │   │   ├── commonMass
+    │   │   ├── library1
+    │   │   └── library2
+    │   ├── Ontology
+    │   │   ├── pathways
+    │   │   ├── metaboliteSets
+    │   │   ├── similarityGroups
+    │   │   └── ontologyTrees
+    │   ├── Compounds
+    │   ├── Reactions
+    │   └── EmpiricalCompounds
+    │
+    ├── Testing
+    │   ├── Mummichog
+    │   │   ├── model1
+    │   │   ├── model2
+    │   │   ├── model3
+    │   │   └── modelx
+    │   ├── GEMS
+    │   │   ├── model1
+    │   │   ├── model2
+    │   │   ├── model3
+    │   │   └── modelx
+    │   ├── Annotation
+    │   │   ├── contaminants
+    │   │   ├── commonMass
+    │   │   ├── library1
+    │   │   └── library2
+    │   ├── Ontology
+    │   │   ├── pathways
+    │   │   ├── metaboliteSets
+    │   │   ├── similarityGroups
+    │   │   └── ontologyTrees
+    │   ├── Compounds
+    │   ├── Reactions
+    │   └── EmpiricalCompounds
+    │
+    └── MetaData
+
+where 
+- GEMS are for genome scale metabolic models, 
+- mummichog for mummichog consumption
+- Annotation for metabolomics data annotation (used by mass2chem)
+- Ontology for enrichment tests
+
+
 
 
 
