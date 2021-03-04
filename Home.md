@@ -4,7 +4,7 @@ This is the experimental noSQL database to store both experimental mass spec dat
 
 This will be GCP based. We will experiment the design using various kinds and data models.
 
-## Three sub-Databases, with associated applications
+## Three categories
 
 * serve released metabolic models (app: azimuth-serve)
 
