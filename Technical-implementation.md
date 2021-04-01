@@ -45,82 +45,48 @@ Used for Azimuth:
 
 https://firebase.google.com/docs/firestore/data-model#subcollections
 
+    ├── Collected_GEMs (collection)
+    │   ├── ATLAS (document)
+    │   │   ├── Reactions (subcollection)
+    │   │   ├── Compounds (subcollection)
+    │   │   └── Pathways (subcollection)
+    │   ├── RECON3D (document)
+    │   │   ├── Reactions (subcollection)
+    │   │   ├── Compounds (subcollection)
+    │   │   └── Pathways (subcollection)
+    │   ├── Model2 (document)
+    │   │   ├── Reactions (subcollection)
+    │   │   ├── Compounds (subcollection)
+    │   │   └── Pathways (subcollection)
 
-    ├── Production
-    │   ├── Mummichog
-    │   │   ├── model1
-    │   │   ├── model2
-    │   │   ├── model3
-    │   │   └── modelx
-    │   ├── GEMS
-    │   │   ├── model1
-    │   │   ├── model2
-    │   │   ├── model3
-    │   │   └── modelx
-    │   ├── Annotation
-    │   │   ├── contaminants
-    │   │   ├── commonMass
-    │   │   ├── library1
-    │   │   └── library2
-    │   ├── Ontology
-    │   │   ├── pathways
-    │   │   ├── metaboliteSets
-    │   │   ├── similarityGroups
-    │   │   └── ontologyTrees
-    │   ├── Compounds
-    │   ├── Reactions
-    │   └── EmpiricalCompounds
-    │
-    ├── Staging
-    │   ├── Mummichog
-    │   │   ├── model1
-    │   │   ├── model2
-    │   │   ├── model3
-    │   │   └── modelx
-    │   ├── GEMS
-    │   │   ├── model1
-    │   │   ├── model2
-    │   │   ├── model3
-    │   │   └── modelx
-    │   ├── Annotation
-    │   │   ├── contaminants
-    │   │   ├── commonMass
-    │   │   ├── library1
-    │   │   └── library2
-    │   ├── Ontology
-    │   │   ├── pathways
-    │   │   ├── metaboliteSets
-    │   │   ├── similarityGroups
-    │   │   └── ontologyTrees
-    │   ├── Compounds
-    │   ├── Reactions
-    │   └── EmpiricalCompounds
-    │
-    ├── Testing
-    │   ├── Mummichog
-    │   │   ├── model1
-    │   │   ├── model2
-    │   │   ├── model3
-    │   │   └── modelx
-    │   ├── GEMS
-    │   │   ├── model1
-    │   │   ├── model2
-    │   │   ├── model3
-    │   │   └── modelx
-    │   ├── Annotation
-    │   │   ├── contaminants
-    │   │   ├── commonMass
-    │   │   ├── library1
-    │   │   └── library2
-    │   ├── Ontology
-    │   │   ├── pathways
-    │   │   ├── metaboliteSets
-    │   │   ├── similarityGroups
-    │   │   └── ontologyTrees
-    │   ├── Compounds
-    │   ├── Reactions
-    │   └── EmpiricalCompounds
-    │
+    ├── EBI_Biomodels (collection)
+    │   ├── Model1 (document)
+    │   │   ├── Reactions (subcollection)
+    │   │   ├── Compounds (subcollection)
+    │   │   └── Pathways (subcollection)
+    │   ├── Model2 (document)
+    │   │   ├── Reactions (subcollection)
+    │   │   ├── Compounds (subcollection)
+    │   │   └── Pathways (subcollection)
+
+    ├── AGORA_models (collection)
+    │   ├── Model1 (document)
+    │   │   ├── Reactions (subcollection)
+    │   │   ├── Compounds (subcollection)
+    │   │   └── Pathways (subcollection)
+    │   ├── Model2 (document)
+    │   │   ├── Reactions (subcollection)
+    │   │   ├── Compounds (subcollection)
+    │   │   └── Pathways (subcollection)
+
+    ├── Compounds (collection)
+    ├── Spectra (collection)
+    ├── EmpiricalCompounds (collection)
+
+    ├── Project1001 (collection)
+    ├── Project1002 (collection)
+    ├── Project1003 (collection)
+
     └── MetaData
 
 where 
