@@ -2,7 +2,6 @@
 
 This is the experimental noSQL database to store both experimental mass spec data (metabolites and other chemicals) and metabolic models, thus key infrastructure to enable continuous upgrade of metabolic knowledge.
 
-This will be GCP based. We will experiment the design using various kinds and data models.
 
 ## Three categories
 
@@ -64,37 +63,5 @@ We should have these models accessible from Azimuth.
 
 [Shuzhao 2019-09-03, updated 2020/2]
 
-
-
-***
-**Planning**
-
-* Import existing metabolic models into Azimuth-proto-v1 
-
-  Start with MFN in mummichog, then RECON3D.
-
-* Import existing metabolite databases into Azimuth-proto-v1 
-
-  Start with HMDB.
-
-* Upload experimental data from U2C to Azimuth-proto-v1 
-
-  Start with two experiments, including MS1 and MS^n.
-
-  We'll try out models for a chemical feature. 
-
-  Each feature can be defined by m/z, retention time, mas intensity, total ion count, FWHM and peak shape, and meta information from the experiment (instrument, experiment ID, etc).
-
-* Experimenting UI for data presentation and visualization 
-
-  This will be javasript based.
-
-  Use Massbank of North America, http://adap.cloud/ and HMDB as starting examples.
-
-## Future modeling
-
-The metabolic models can become more elaborate. The COBRA project has a set of model definitions, which can be considered at next stage:
-
-https://github.com/opencobra/cobrapy/tree/devel/cobra
 
 
