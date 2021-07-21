@@ -1,6 +1,11 @@
 Will merge into mass2chem.
 
-HMDB 4 uses one large XML file for all metabolites. Need lxml for performance.
+HMDB 4 uses one large XML file for all metabolites. 
+
+Need lxml for performance.
+
+Need throttle for file > 2 GB.
+
 
     from lxml import etree as ET 
 
