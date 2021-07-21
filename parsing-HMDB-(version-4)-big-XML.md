@@ -4,7 +4,7 @@ HMDB 4 uses one large XML file for all metabolites.
 
 Need lxml for performance.
 
-Need throttle for file > 2 GB.
+Need throttle for file > 2 GB. Larger files will have to be partitioned, depending on memeory limit.
 
 
     from lxml import etree as ET 
@@ -12,7 +12,7 @@ Need throttle for file > 2 GB.
     infile = 'serum_metabolites.xml'
 
     # fields to retrieve
-    wanted = ['accession', 'name', 'chemical_formula', 'monisotopic_moleculate_weight', 'iupac_name', 
+    wanted = ['accession', 'name', 'chemical_formula', 'monisotopic_molecular_weight', 'iupac_name', 
         'traditional_iupac', 'cas_registry_number', 'smiles', 'inchi', 'inchikey', 'pathways', 
         'normal_concentrations', 'abnormal_concentrations', 'diseases', 'drugbank_id', 
         'drugbank_metabolite_id', 'phenol_explorer_compound_id', 'phenol_explorer_metabolite_id', 
