@@ -55,3 +55,38 @@ Need throttle for file > 2 GB. Larger files will have to be partitioned, dependi
             results.append(extract_dict(child, wanted, prefix=prefix))
 
         return results
+
+The above does not deal with nested structures either. E.g.
+
+	  <normal_concentrations>
+	    <concentration>
+	      <biospecimen>Blood</biospecimen>
+	      <concentration_value/>
+	      <concentration_units/>
+	      <subject_age>Adult (&gt;18 years old)</subject_age>
+	      <subject_sex>Male</subject_sex>
+	      <subject_condition>Normal</subject_condition>
+	      <comment>Detected by GC-MS</comment>
+	      <references>
+		<reference>
+		  <reference_text>Bicikova M, Hill M, Ripova D, Mohr P, Hampl R: Determination of steroid metabolome as a possible tool for laboratory diagnosis of schizophrenia. J Steroid Biochem Mol Biol. 2013 Jan;133:77-83. doi: 10.1016/j.jsbmb.2012.08.009. Epub 2012 Aug 24.</reference_text>
+		  <pubmed_id>22944140</pubmed_id>
+		</reference>
+	      </references>
+	    </concentration>
+	    <concentration>
+	      <biospecimen>Blood</biospecimen>
+	      <concentration_value>0.00065 (0.00053-0.00088)</concentration_value>
+	      <concentration_units>uM</concentration_units>
+	      <subject_age>Adult (&gt;18 years old)</subject_age>
+	      <subject_sex>Both</subject_sex>
+	      <subject_condition>Normal</subject_condition>
+	      <references>
+		<reference>
+		  <reference_text>Kancheva L, Hill M, Vcelakova H, Vrbikova J, Pelikanova T, Starka L: The identification and simultaneous quantification of neuroactive androstane steroids and their polar conjugates in the serum of adult men, using gas chromatography-mass spectrometry. Steroids. 2007 Oct;72(11-12):792-801. Epub 2007 Jul 10.</reference_text>
+		  <pubmed_id>17716701</pubmed_id>
+		</reference>
+	      </references>
+	    </concentration>
+
+Need to fine tune for those applications.
