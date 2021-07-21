@@ -1,5 +1,5 @@
 
-    parsing HMDB metabolites
+    parsing HMDB metabolites, using Python 2
 
 
     In [2]: tree = ET.parse('HMDB61114.xml')
