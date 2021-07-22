@@ -1,3 +1,4 @@
+# Page obsolete - need update
 
 Metabolic models consist of reactions and pathways.
 * from existing databases if license compatible
