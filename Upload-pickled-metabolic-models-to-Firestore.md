@@ -60,7 +60,7 @@ using collection/document/subcollection/document structure
 	>>> db = firestore.Client()
 	>>> 
 	>>> ref = db.collection('Testing')
-	>>> 
+	>>> # to read existing documents 
 	>>> docs = ref.stream()
 	>>> 
 	>>> for doc in docs:
@@ -79,7 +79,7 @@ using collection/document/subcollection/document structure
 
 	>>> mydata['list_of_pathways'][0]
 	{'id': 'group1', 'name': 'Alanine and aspartate metabolism', 'list_of_reactions': ['AGTim', 'AGTix', 'ARGSS', 'ASNNm', 'ASNS1', 'ASPNATm', 'ASPTAm', 'DASPO1p', 'NACASPAH', 'RE1473C', 'RE2031M', 'RE2642C', 'ALAR', 'ASPTA', 'r0127', 'ARGSL']}
-	>>> 
+	>>> # This will upload all pathways via pathway objects:
 	>>> for pathway in mydata['list_of_pathways']:
 	...   path_ref = m_ref.collection(u'list_of_pathways').document( pathway['id'] )
 	...   path_ref.set( pathway )
